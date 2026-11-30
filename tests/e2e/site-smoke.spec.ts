@@ -44,7 +44,7 @@ test('representative exercise and simulator routes render', async ({ page }) => 
   await expect(
     page.getByRole('heading', {
       level: 1,
-      name: 'Webhook Delivery Simulator',
+      name: 'Simulador de Entrega de Webhooks',
       exact: true,
     })
   ).toBeVisible();
